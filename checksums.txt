@@ -1,0 +1,8 @@
+# SHA-256 digests of the secruna 0.1.1 release archives that this action tag may install
+# (scan-engine.md §10.1): the lines of the release's checksums.txt, copied after its cosign
+# signature verified. install.sh refuses any version without lines here.
+fc98adfa108293674707f50b722822157fc528a82ca29f35b4da0cf32e63e2a3  secruna_0.1.1_darwin_amd64.tar.gz
+c05ceb17a4c77280146859866cbd2f98ba28555561f707203be52ff4771047cf  secruna_0.1.1_darwin_arm64.tar.gz
+779d4ee25a560e5def9a1dbbd664a0ad0b2dc05187e0afd8af2b7e4c9bba9503  secruna_0.1.1_linux_amd64.tar.gz
+74386603fcd41559c4a674b620f892e5fafd4fbdd415fb247f7b7e9c114ffc8b  secruna_0.1.1_linux_arm64.tar.gz
+9c6bf2d3cc574b0d9f4f7a0d1903b0caab55e3c765b172c0220e9250efdedd51  secruna_0.1.1_windows_amd64.zip
