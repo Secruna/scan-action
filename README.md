@@ -44,7 +44,7 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 2 # the base commit of a pull request
-      - uses: secruna/scan-action@<full commit SHA> # v0.1.9
+      - uses: secruna/scan-action@<full commit SHA> # v0.2.0
         with:
           fail-on: high
           upload-sarif: true
@@ -59,13 +59,13 @@ Replace `<full commit SHA>` with the 40-character commit SHA of the action tag i
 |---|---|---|
 | `path` | `.` | Paths to scan, separated by blanks; each must be inside a git work tree |
 | `fail-on` | `high` | `--fail-on`: the action fails when a finding is at or above this level |
-| `format` | `sarif` | Extra outputs, comma-separated, among `sarif`, `json` and `md`, written to `${RUNNER_TEMP}/secruna/scan.<ext>`. The Markdown report is always written |
+| `format` | `sarif` | Extra outputs, comma-separated (blanks around a comma are allowed), among `sarif`, `json` and `md`, written to `${RUNNER_TEMP}/secruna/scan.<ext>`. The Markdown report is always written |
 | `baseline` | empty | Path of a baseline file in the repository (`--baseline`); on a pull request its content comes from the base commit |
 | `allow-privileged-trigger` | `false` | `true` lets the action run on `pull_request_target` and `workflow_run`. Set it only in a job without secrets and with a read-only token; the head commit of the pull request must then be checked out |
 | `upload` | `false` | `true` uploads scan metadata to Control with the identity of the CI job; it is separate from `upload-sarif` |
 | `upload-sarif` | `false` | `true` uploads the SARIF file with `github/codeql-action/upload-sarif`; without `sarif` in `format`, or with a value other than `true` or `false`, the action fails with exit code 2 before the scan |
 | `sarif-category` | `secruna-scan` | Category of the upload and prefix of `automationDetails.id` |
-| `version` | `0.1.9` | Secruna release; it must be listed in the action's `checksums.txt` |
+| `version` | `0.2.0` | Secruna release; it must be listed in the action's `checksums.txt` |
 | `args` | empty | Extra arguments for `secruna scan`, for example `--skip-rule SCN-704` |
 
 Every input reaches the scripts as an environment variable. `path` and `args` are split into words at blanks,
